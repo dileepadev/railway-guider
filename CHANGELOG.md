@@ -13,6 +13,24 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v1.0.0] - 2026-12-31
+
+### Added - v1.0.0
+
+- First tagged release of Railway Guider Passenger Mobile App on GitHub. The project was first released on July 3, 2020.
+- Sign-up, login and password reset, with email and mobile verification.
+- Train schedules, train booking and QR tickets.
+- Booked train locations on a map.
+- Gift cards, railway articles and notifications.
+
+### Changed - v1.0.0
+
+- Clean re-upload to new GitHub account for migration purposes.
+
+### Fixed - v1.0.0
+
+- Minor compatibility fixes to ensure the project runs correctly in the current environment.
+
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
@@ -21,3 +39,4 @@ Changes are organized into the following categories:
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/railway-guider/branches
+[v1.0.0]: https://github.com/dileepadev/railway-guider/releases/tag/v1.0.0
